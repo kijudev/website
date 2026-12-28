@@ -1,4 +1,14 @@
 {
+  "algae": {
+    "width": 800,
+    "height": 800,
+    "widths": [
+      480,
+      800
+    ],
+    "color": "#243982",
+    "placeholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQABAAA4BaJagCdAEPhqMJ1YAA/uzXx9hyi9tWxRthAZGuPfO8cUwxLdshw9/tT7CO++3qS6XFoAAA"
+  },
   "astronaut": {
     "width": 800,
     "height": 800,
@@ -19,6 +29,16 @@
     "color": "#b1a896",
     "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQABAAA4BaJYwCdADZjuhqOAD+xRcjkZVuKo1tEsQKikANO58rA5r5Xk/GpFAA"
   },
+  "chip": {
+    "width": 800,
+    "height": 800,
+    "widths": [
+      480,
+      800
+    ],
+    "color": "#d9af3c",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACQAQCdASoQABAAA4BaJaACdLoAA5gA/upG0K38DjEVNSz/4tDla5h8R3IyG3MAAAA="
+  },
   "core-memory": {
     "width": 800,
     "height": 800,
@@ -26,8 +46,8 @@
       480,
       800
     ],
-    "color": "#c34939",
-    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQABAAA4BaJagCdLoAAca+MYAA/hZTUKymB3+7Wx/uY/iuZkB818QMm/+CC2o9MOIAAA=="
+    "color": "#e15846",
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQABAAA4BaJagCdLoAAgUvwAAA7PeIMzukrlKJX9fAFPVH/xvHW31t7KAAAA=="
   },
   "craters": {
     "width": 800,
@@ -36,8 +56,8 @@
       480,
       800
     ],
-    "color": "#a06e10",
-    "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQABAAA4BaJbACdLoAAXGrwf+AAP2Wr/HoDB0RGkJyvvHYMPWvzp3Vs2e4i3/0I3Ryr1h6Ht2Lt0EAAAA="
+    "color": "#ce9315",
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAwAgCdASoQABAAA4BaJagCdLoAAvH0c90QsAD8f0nIGNxxibLNgDukyXSf/kGPYL2Na6/tswfQWgAA"
   },
   "earth": {
     "width": 600,
@@ -96,8 +116,8 @@
       480,
       800
     ],
-    "color": "#c33323",
-    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABQAgCdASoQABAAA4BaJagCdLoAAwi+31q9cAAA/tppjNGB+N2fee2mAgH8P8Pb+f/G8eBXcqltegAA"
+    "color": "#db402d",
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAwAgCdASoQABAAA4BaJbACdLoAAwbBB6Q4AAD+nXxoDCo4NFZXWz+vmWFOQf+Wf+f3kvg1ugAAAA=="
   },
   "seaweed": {
     "width": 800,

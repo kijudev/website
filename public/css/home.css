@@ -25,6 +25,8 @@
 
     footer p {
         margin-right: auto;
+        font: var(--font-mono-weight) var(--font-mono-size) / 1
+            var(--font-mono);
     }
 
     a {
@@ -39,8 +41,24 @@
     }
 
     @media (max-aspect-ratio: 3/4) {
+        /* Same three columns as the letters above */
+        footer {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0;
+            padding: 0 0 env(safe-area-inset-bottom);
+        }
+
         footer p {
-            flex-basis: 100%;
+            grid-column: 1 / -1;
+        }
+
+        footer > * {
+            padding: var(--space-s);
+        }
+
+        a {
+            padding-block: 1rem;
         }
     }
 }
@@ -59,21 +77,23 @@
     .letters svg {
         width: 100%;
         height: 100%;
-        background: var(--photo) var(--focus, center) / cover;
+        background: var(--photo) center / cover;
         fill: var(--flat);
         fill-rule: evenodd;
     }
 
     .seaweed { --photo: url("/img/seaweed-800.avif"); }
     .moth { --photo: url("/img/moth-800.avif"); }
-    .astronaut { --photo: url("/img/astronaut-800.avif"); --focus: top; }
+    .astronaut { --photo: url("/img/astronaut-800.avif"); }
     .core-memory { --photo: url("/img/core-memory-800.avif"); }
     .punch-card { --photo: url("/img/punch-card-800.avif"); }
     .tracks { --photo: url("/img/tracks-800.avif"); }
     .bootprint { --photo: url("/img/bootprint-800.avif"); }
-    .operator { --photo: url("/img/operator-800.avif"); --focus: top; }
+    .operator { --photo: url("/img/operator-800.avif"); }
     .craters { --photo: url("/img/craters-800.avif"); }
     .saturn { --photo: url("/img/saturn-800.avif"); }
+    .chip { --photo: url("/img/chip-800.avif"); }
+    .algae { --photo: url("/img/algae-800.avif"); }
 
     .red { --flat: var(--red); }
     .blue { --flat: var(--blue); }
@@ -93,13 +113,69 @@
         height: 48%;
     }
 
-    /* Phones: the names run down in two columns */
+    /* Two extra photos that fill the empty tiles in the narrower grids */
+    .spare {
+        display: none;
+    }
+
+    /*
+     * Squarish windows and tablets:
+     *   J A K U
+     *   B . K i
+     *   J E K .
+     */
+    @media (max-aspect-ratio: 6/5) {
+        .letters {
+            grid-template: repeat(3, minmax(0, 1fr)) / repeat(4, 1fr);
+            height: min(75vw, 100svh - var(--footer-height));
+        }
+
+        .letters .i,
+        .earth {
+            grid-area: 2 / 4;
+        }
+
+        .spare {
+            display: block;
+        }
+    }
+
+    /*
+     * Phones:
+     *   J A K
+     *   U B .
+     *   K i J
+     *   E K .
+     */
     @media (max-aspect-ratio: 3/4) {
         .letters {
-            grid-template: repeat(5, minmax(0, 1fr)) / repeat(2, 1fr);
-            grid-auto-flow: column;
-            height: calc(100svh - var(--footer-height));
+            grid-template: repeat(4, minmax(0, 1fr)) / repeat(3, 1fr);
+            height: min(400vw / 3, 100svh - var(--footer-height));
         }
+
+        .letters .i,
+        .earth {
+            grid-area: 3 / 2;
+        }
+
+        /* Small tiles: a coat of flat color calms the photo, so the letter wins */
+        .letters svg {
+            --coat: color-mix(in srgb, var(--tone) var(--mute), transparent);
+            background-image: linear-gradient(var(--coat), var(--coat)), var(--photo);
+        }
+
+        .seaweed { --photo: url("/img/seaweed-480.avif"); --tone: #0c2a6e; }
+        .moth { --photo: url("/img/moth-480.avif"); --tone: #ffe58a; }
+        .astronaut { --photo: url("/img/astronaut-480.avif"); --tone: #2b52cf; }
+        .core-memory { --photo: url("/img/core-memory-480.avif"); --tone: #f0604c; }
+        .punch-card { --photo: url("/img/punch-card-480.avif"); --tone: var(--blue); }
+        .tracks { --photo: url("/img/tracks-480.avif"); --tone: #d8cdb8; }
+        .bootprint { --photo: url("/img/bootprint-480.avif"); --tone: #5a5145; }
+        .operator { --photo: url("/img/operator-480.avif"); --tone: #e6dcc8; }
+        .craters { --photo: url("/img/craters-480.avif"); --tone: var(--yellow); }
+        .saturn { --photo: url("/img/saturn-480.avif"); --tone: #f0503a; }
+        .chip { --photo: url("/img/chip-480.avif"); --tone: var(--yellow); }
+        .algae { --photo: url("/img/algae-480.avif"); --tone: var(--blue); }
     }
 }
 
