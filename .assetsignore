@@ -5,3 +5,8 @@ moodboard
 node_modules
 README.md
 wrangler.jsonc
+images
+scripts
+flake.nix
+flake.lock
+justfile

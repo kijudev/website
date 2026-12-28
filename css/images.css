@@ -1,0 +1,25 @@
+.lazy-image {
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+}
+
+.lazy-image img {
+    width: 100%;
+    height: auto;
+}
+
+@media (scripting: enabled) {
+    .lazy-image img {
+        opacity: 0;
+        filter: blur(12px);
+        transition:
+            opacity 0.6s ease,
+            filter 0.6s ease;
+    }
+
+    .lazy-image.is-loaded img {
+        opacity: 1;
+        filter: none;
+    }
+}
