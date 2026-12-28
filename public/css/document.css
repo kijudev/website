@@ -1,0 +1,55 @@
+@layer document {
+    body {
+        background: var(--background);
+        color: var(--text);
+        font: var(--text-weight) var(--text-size) / 1.5 var(--font);
+    }
+
+    header,
+    footer {
+        padding: var(--space-l);
+    }
+
+    header p,
+    footer p {
+        max-width: 36rem;
+    }
+
+    h1,
+    h2 {
+        font-weight: var(--font-weight);
+        line-height: 1;
+    }
+
+    h1 {
+        margin: 0.3em 0 0.25em -0.04em;
+        font-size: var(--title-size);
+    }
+
+    h2 {
+        margin: 0.4em 0 0.3em;
+        font-size: var(--heading-size);
+    }
+
+    .note,
+    footer {
+        font: var(--font-mono-weight) var(--font-mono-small) / 1.6
+            var(--font-mono);
+    }
+
+    .back {
+        position: relative;
+    }
+
+    .back::before {
+        content: "";
+        position: absolute;
+        inset-block: 0;
+        right: calc(100% + 0.5em);
+        width: 0.7em;
+        height: 0.8em;
+        margin-block: auto;
+        background: var(--black);
+        clip-path: polygon(0 50%, 100% 0, 100% 100%);
+    }
+}

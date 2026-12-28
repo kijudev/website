@@ -52,11 +52,16 @@
     --font: Jost, Futura, sans-serif;
     --font-weight: 700;
     --font-size: clamp(1.25rem, 2vw, 1.9rem);
+    --title-size: clamp(3.5rem, 12vw, 9rem);
+    --heading-size: clamp(1.4rem, 2.2vw, 2rem);
+    --text-weight: 400;
+    --text-size: 1.05rem;
 
     --font-mono: "Martian Mono", ui-monospace, monospace;
     --font-mono-weight: 400;
     --font-mono-bold: 800;
     --font-mono-size: clamp(0.8rem, 1.1vw, 1.05rem);
+    --font-mono-small: 0.75rem;
 
     /* Spacing */
     --space-s: 0.6rem;
@@ -66,4 +71,14 @@
 
     /* Motion */
     --spin: 90s;
+}
+
+a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+a:hover {
+    color: var(--red);
 }
