@@ -1,0 +1,130 @@
+@layer reset, theme, letters, motion, document, page;
+
+@import url("base.css") layer(reset);
+@import url("theme.css") layer(theme);
+@import url("letters.css");
+@import url("document.css");
+
+@layer page {
+    section {
+        padding: var(--space-l);
+    }
+
+    section > p,
+    ol {
+        max-width: 36rem;
+    }
+
+    h2 {
+        margin: 0 0 var(--space-m);
+        font-size: calc(var(--heading-size) * 1.6);
+    }
+
+    h3 {
+        font: var(--font-weight) var(--heading-size) / 1 var(--font);
+    }
+
+    ul + p,
+    p + ul,
+    .letters + p {
+        margin-top: var(--space-m);
+    }
+
+    .colors,
+    .letters {
+        margin-inline: calc(-1 * var(--space-l));
+    }
+
+    .colors {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .colors li {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: var(--space-m);
+        aspect-ratio: 1;
+        padding: var(--space-m);
+        background: var(--flat);
+    }
+
+    .colors :is(.blue, .black) {
+        color: var(--paper);
+    }
+
+    .type li {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        align-items: end;
+        gap: var(--space-s) var(--space-m);
+        padding-block: var(--space-m);
+        border-top: 2px solid;
+    }
+
+    .spacing,
+    .grids {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-l);
+        margin-top: var(--space-m);
+    }
+
+    .bar {
+        display: block;
+        height: 6rem;
+        margin-bottom: var(--space-s);
+        background: var(--red);
+    }
+
+    pre {
+        margin-bottom: var(--space-s);
+        font: var(--font-mono-bold) 2rem / 1 var(--font-mono);
+    }
+
+    .tiles {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+        gap: var(--space-m) 0;
+    }
+
+    .frame {
+        display: grid;
+        aspect-ratio: 1;
+    }
+
+    .frame > * {
+        grid-area: 1 / 1;
+    }
+
+    .ramp {
+        height: 1rem;
+        margin-bottom: var(--space-s);
+    }
+
+    ol {
+        display: grid;
+        gap: var(--space-s);
+        padding-left: 2.2rem;
+    }
+
+    ol ::marker {
+        font: var(--font-mono-bold) var(--font-mono-small) / 1 var(--font-mono);
+    }
+
+    @media (max-width: 50rem) {
+        .colors {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .colors li:last-child {
+            grid-column: 1 / -1;
+            aspect-ratio: auto;
+        }
+
+        .type li {
+            grid-template-columns: 1fr;
+        }
+    }
+}

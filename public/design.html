@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Design · Jakub Kijek</title>
+        <meta
+            name="description"
+            content="The colors, fonts, sizes, graphics and rules behind this website."
+        />
+        <meta name="theme-color" content="#f3ebda" />
+        <link rel="stylesheet" href="/css/design.css" />
+        <script src="/js/design.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <a class="note back" href="/">Jakub Kijek</a>
+            <h1>Design</h1>
+            <p>
+                Bauhaus shapes, Polish film posters and old photos of space,
+                computers and seaweed. Values that start with - are read from
+                the live stylesheet, so they are always current.
+            </p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Colors</h2>
+                <ul class="colors" role="list">
+                    <li class="red">
+                        <h3>Red</h3>
+                        <p class="note">
+                            <span data-token="--red">--red</span><br />Letters,
+                            hover<br />3.7:1 on paper
+                        </p>
+                    </li>
+                    <li class="blue">
+                        <h3>Blue</h3>
+                        <p class="note">
+                            <span data-token="--blue">--blue</span
+                            ><br />Letters<br />7.4:1 on paper
+                        </p>
+                    </li>
+                    <li class="yellow">
+                        <h3>Yellow</h3>
+                        <p class="note">
+                            <span data-token="--yellow">--yellow</span
+                            ><br />Letters, the i<br />1.5:1 on paper
+                        </p>
+                    </li>
+                    <li class="black">
+                        <h3>Black</h3>
+                        <p class="note">
+                            <span data-token="--black">--black</span><br />Text,
+                            letters<br />15.8:1 on paper
+                        </p>
+                    </li>
+                    <li class="paper">
+                        <h3>Paper</h3>
+                        <p class="note">
+                            <span data-token="--paper">--paper</span
+                            ><br />Background, letters
+                        </p>
+                    </li>
+                </ul>
+                <p>
+                    Text is black on paper. Blue is dark enough for text too.
+                    Red is only for large type and hover, and yellow never
+                    carries text on paper.
+                </p>
+            </section>
+
+            <section>
+                <h2>Type</h2>
+                <ul class="type" role="list">
+                    <li>
+                        <p
+                            style="
+                                font: var(--font-weight) var(--title-size) / 1
+                                    var(--font);
+                            "
+                        >
+                            Jakub Kijek
+                        </p>
+                        <p class="note">
+                            Title. Jost 700. One per page.<br /><span
+                                data-token="--title-size"
+                                >--title-size</span
+                            >
+                        </p>
+                    </li>
+                    <li>
+                        <p
+                            style="
+                                font: var(--font-weight) var(--heading-size) / 1
+                                    var(--font);
+                            "
+                        >
+                            The first computer bug
+                        </p>
+                        <p class="note">
+                            Heading. Jost 700. Section and photo titles.<br /><span
+                                data-token="--heading-size"
+                                >--heading-size</span
+                            >
+                        </p>
+                    </li>
+                    <li>
+                        <p
+                            style="
+                                font: var(--font-weight) var(--font-size) / 1
+                                    var(--font);
+                            "
+                        >
+                            GitHub LinkedIn Discord
+                        </p>
+                        <p class="note">
+                            Link. Jost 700. The big links on the main page.<br /><span
+                                data-token="--font-size"
+                                >--font-size</span
+                            >
+                        </p>
+                    </li>
+                    <li>
+                        <p
+                            style="
+                                font: var(--text-weight) var(--text-size) / 1.5
+                                    var(--font);
+                            "
+                        >
+                            A moth found in relay 70 of an early computer.
+                        </p>
+                        <p class="note">
+                            Text. Jost 400. Anything longer than a line.<br /><span
+                                data-token="--text-size"
+                                >--text-size</span
+                            >
+                        </p>
+                    </li>
+                    <li>
+                        <p
+                            style="
+                                font: var(--font-mono-bold)
+                                    var(--font-mono-size) / 1 var(--font-mono);
+                            "
+                        >
+                            Under construction
+                        </p>
+                        <p class="note">
+                            Status. Martian Mono 800. Short status lines.<br /><span
+                                data-token="--font-mono-size"
+                                >--font-mono-size</span
+                            >
+                        </p>
+                    </li>
+                    <li>
+                        <p
+                            style="
+                                font: var(--font-mono-weight)
+                                    var(--font-mono-small) / 1.6
+                                    var(--font-mono);
+                            "
+                        >
+                            Apollo 15, 26 July 1971. Zażółć gęślą jaźń.
+                        </p>
+                        <p class="note">
+                            Note. Martian Mono 400. Dates, credits, code.<br /><span
+                                data-token="--font-mono-small"
+                                >--font-mono-small</span
+                            >
+                        </p>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Spacing</h2>
+                <ul class="spacing" role="list">
+                    <li>
+                        <span class="bar" style="width: var(--space-s)"></span>
+                        <p class="note">
+                            <span data-token="--space-s">--space-s</span
+                            ><br />Around links, small gaps
+                        </p>
+                    </li>
+                    <li>
+                        <span class="bar" style="width: var(--space-m)"></span>
+                        <p class="note">
+                            <span data-token="--space-m">--space-m</span
+                            ><br />Between links, inside cards
+                        </p>
+                    </li>
+                    <li>
+                        <span class="bar" style="width: var(--space-l)"></span>
+                        <p class="note">
+                            <span data-token="--space-l">--space-l</span
+                            ><br />Page edges
+                        </p>
+                    </li>
+                    <li>
+                        <span
+                            class="bar"
+                            style="width: var(--footer-height)"
+                        ></span>
+                        <p class="note">
+                            <span data-token="--footer-height"
+                                >--footer-height</span
+                            ><br />Kept free under the letters
+                        </p>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>The mark</h2>
+                <div class="letters" role="img" aria-label="Jakub Kijek">
+                    <svg
+                        class="tile seaweed red"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M-2 -2H50V50H0A50 50 0 0 0 100 50V-2H102V102H-2Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile moth black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M0 102V50A50 50 0 0 1 100 50V102H68V76H32V102Z M50 32A14 14 0 0 0 50 60A14 14 0 0 0 50 32Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile astronaut paper"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile core-memory black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M34 -2V50A16 16 0 0 0 66 50V-2Z M-2 -2H0V50A50 50 0 0 0 100 50V-2H102V102H-2Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile punch-card paper"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M75 -2V0A25 25 0 0 1 75 50A25 25 0 0 1 75 100V102H102V-2Z M66 13A12 12 0 0 0 66 37A12 12 0 0 0 66 13Z M66 63A12 12 0 0 0 66 87A12 12 0 0 0 66 63Z"
+                        />
+                    </svg>
+                    <svg class="tile chip spare"></svg>
+                    <svg
+                        class="tile tracks blue"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile bootprint yellow i"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path d="M-2 -2H102V102H70V48H30V102H-2Z" />
+                    </svg>
+                    <svg
+                        class="tile operator red"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path d="M50 -2H102V50H100A50 50 0 0 1 0 50H50Z" />
+                    </svg>
+                    <svg
+                        class="tile craters black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path d="M102 22H40V39H82V61H40V78H102Z" />
+                    </svg>
+                    <svg
+                        class="tile saturn black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                        />
+                    </svg>
+                    <svg class="tile algae spare"></svg>
+                    <img
+                        class="earth"
+                        src="/img/earth-600.avif"
+                        alt=""
+                        width="600"
+                        height="600"
+                    />
+                </div>
+                <p>
+                    Ten square tiles, edge to edge. It changes grid with the
+                    window: five columns when wide, four when roughly square,
+                    three on phones. The two extra photos fill the empty tiles.
+                </p>
+                <ul class="grids" role="list">
+                    <li>
+                        <pre>
+JAKUB
+KIJEK</pre>
+                        <p class="note">Wide</p>
+                    </li>
+                    <li>
+                        <pre>
+JAKU
+B▪KI
+JEK▪</pre>
+                        <p class="note">Up to 6/5</p>
+                    </li>
+                    <li>
+                        <pre>
+JAK
+UB▪
+KIJ
+EK▪</pre>
+                        <p class="note">Up to 3/4</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Tiles</h2>
+                <p>
+                    A tile is one photo and one flat shape. The photo is turned
+                    gray, then printed in three colors: shadows, midtones and
+                    highlights, listed under each tile.
+                </p>
+                <ul class="tiles" role="list">
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile seaweed red"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M-2 -2H50V50H0A50 50 0 0 0 100 50V-2H102V102H-2Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #0c2a6e,
+                                    #2b62c4,
+                                    #f7efdf
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            J, seaweed<br />#0c2a6e<br />#2b62c4<br />#f7efdf
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile moth black"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M0 102V50A50 50 0 0 1 100 50V102H68V76H32V102Z M50 32A14 14 0 0 0 50 60A14 14 0 0 0 50 32Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #3d2000,
+                                    #f5b50a,
+                                    #ffedb0
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            A, moth<br />#3d2000<br />#f5b50a<br />#ffedb0
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile astronaut paper"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #06124a,
+                                    #2b52cf,
+                                    #dfe6ff
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            K, astronaut<br />#06124a<br />#2b52cf<br />#dfe6ff
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile core-memory black"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M34 -2V50A16 16 0 0 0 66 50V-2Z M-2 -2H0V50A50 50 0 0 0 100 50V-2H102V102H-2Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #b41d10,
+                                    #ea4430,
+                                    #ffe6d2
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            U, core memory<br />#b41d10<br />#ea4430<br />#ffe6d2
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile punch-card paper"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M75 -2V0A25 25 0 0 1 75 50A25 25 0 0 1 75 100V102H102V-2Z M66 13A12 12 0 0 0 66 37A12 12 0 0 0 66 13Z M66 63A12 12 0 0 0 66 87A12 12 0 0 0 66 63Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #0b1f66,
+                                    #1e3fae,
+                                    #f3ebda
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            B, punch card<br />#0b1f66<br />#1e3fae<br />#f3ebda
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile chip"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            ></svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #3d2000,
+                                    #f5b50a,
+                                    #ffedb0
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            Extra tile, chip<br />#3d2000<br />#f5b50a<br />#ffedb0
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile tracks blue"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #141210,
+                                    #8d877b,
+                                    #efe6d4
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            K, tracks<br />#141210<br />#8d877b<br />#efe6d4
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile bootprint yellow"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path d="M-2 -2H102V102H70V48H30V102H-2Z" />
+                            </svg>
+                            <img
+                                class="earth"
+                                src="/img/earth-600.avif"
+                                alt=""
+                                width="600"
+                                height="600"
+                            />
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #2a251e,
+                                    #a89d89,
+                                    #f7efdf
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            I, bootprint<br />#2a251e<br />#a89d89<br />#f7efdf
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile operator red"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M50 -2H102V50H100A50 50 0 0 1 0 50H50Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #2a251e,
+                                    #a89d89,
+                                    #f7efdf
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            J, operator<br />#2a251e<br />#a89d89<br />#f7efdf
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile craters black"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path d="M102 22H40V39H82V61H40V78H102Z" />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #a56400,
+                                    #f5b50a,
+                                    #fff0b0
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            E, craters<br />#a56400<br />#f5b50a<br />#fff0b0
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile saturn black"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            >
+                                <path
+                                    d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                                />
+                            </svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #cb2818,
+                                    #f0503a,
+                                    #ffeadd
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            K, saturn<br />#cb2818<br />#f0503a<br />#ffeadd
+                        </p>
+                    </li>
+                    <li>
+                        <div class="frame">
+                            <svg
+                                class="tile algae"
+                                viewBox="0 0 100 100"
+                                preserveAspectRatio="none"
+                            ></svg>
+                        </div>
+                        <div
+                            class="ramp"
+                            style="
+                                background: linear-gradient(
+                                    90deg,
+                                    #0b1f66,
+                                    #1e3fae,
+                                    #f3ebda
+                                );
+                            "
+                        ></div>
+                        <p class="note">
+                            Extra tile, algae<br />#0b1f66<br />#1e3fae<br />#f3ebda
+                        </p>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Motion</h2>
+                <p>
+                    Only the Earth moves. One turn takes
+                    <span class="note" data-token="--spin">--spin</span>, and it
+                    stays still for people who prefer reduced motion.
+                </p>
+            </section>
+
+            <section>
+                <h2>Rules</h2>
+                <ol>
+                    <li>The letter comes first, the photo second.</li>
+                    <li>
+                        Tiles touch. No gaps, borders, shadows or round corners.
+                    </li>
+                    <li>One photo and one flat color per tile.</li>
+                    <li>
+                        Letter and background need different brightness, not
+                        just different colors.
+                    </li>
+                    <li>
+                        Shapes come from squares, circles and straight cuts.
+                        They run past the tile’s edge, so no photo shows between
+                        tiles.
+                    </li>
+                    <li>
+                        On phones, photos are covered with
+                        <span class="note" data-token="--mute">--mute</span>
+                        flat color to keep the letters clear.
+                    </li>
+                    <li>Links are always underlined and turn red on hover.</li>
+                    <li>Jost speaks, Martian Mono annotates. No third font.</li>
+                    <li>
+                        Every photo is free to use and listed in
+                        <a href="/sources">Sources</a>.
+                    </li>
+                </ol>
+            </section>
+        </main>
+
+        <footer>
+            <p><a href="/">Main page</a> · <a href="/sources">Sources</a></p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,191 @@
+@layer letters {
+    .letters {
+        display: grid;
+        grid-template: repeat(2, minmax(0, 1fr)) / repeat(5, 1fr);
+        height: min(40vw, 100svh - var(--footer-height));
+    }
+
+    .tile {
+        width: 100%;
+        height: 100%;
+        background: var(--photo) center / cover;
+        fill: var(--flat);
+        fill-rule: evenodd;
+    }
+
+    .seaweed {
+        --photo: url("/img/seaweed-800.avif");
+    }
+    .moth {
+        --photo: url("/img/moth-800.avif");
+    }
+    .astronaut {
+        --photo: url("/img/astronaut-800.avif");
+    }
+    .core-memory {
+        --photo: url("/img/core-memory-800.avif");
+    }
+    .punch-card {
+        --photo: url("/img/punch-card-800.avif");
+    }
+    .tracks {
+        --photo: url("/img/tracks-800.avif");
+    }
+    .bootprint {
+        --photo: url("/img/bootprint-800.avif");
+    }
+    .operator {
+        --photo: url("/img/operator-800.avif");
+    }
+    .craters {
+        --photo: url("/img/craters-800.avif");
+    }
+    .saturn {
+        --photo: url("/img/saturn-800.avif");
+    }
+    .chip {
+        --photo: url("/img/chip-800.avif");
+    }
+    .algae {
+        --photo: url("/img/algae-800.avif");
+    }
+
+    .red {
+        --flat: var(--red);
+    }
+    .blue {
+        --flat: var(--blue);
+    }
+    .yellow {
+        --flat: var(--yellow);
+    }
+    .black {
+        --flat: var(--black);
+    }
+    .paper {
+        --flat: var(--paper);
+    }
+
+    .letters .i,
+    .earth {
+        grid-area: 2 / 2;
+    }
+
+    .earth {
+        justify-self: center;
+        width: auto;
+        height: 48%;
+    }
+
+    .spare {
+        display: none;
+    }
+
+    /*
+     * Squarish windows and tablets:
+     *   J A K U
+     *   B . K i
+     *   J E K .
+     */
+    @media (max-aspect-ratio: 6/5) {
+        .letters {
+            grid-template: repeat(3, minmax(0, 1fr)) / repeat(4, 1fr);
+            height: min(75vw, 100svh - var(--footer-height));
+        }
+
+        .letters .i,
+        .earth {
+            grid-area: 2 / 4;
+        }
+
+        .spare {
+            display: block;
+        }
+    }
+
+    /*
+     * Phones:
+     *   J A K
+     *   U B .
+     *   K i J
+     *   E K .
+     */
+    @media (max-aspect-ratio: 3/4) {
+        .letters {
+            grid-template: repeat(4, minmax(0, 1fr)) / repeat(3, 1fr);
+            height: min(400vw / 3, 100svh - var(--footer-height));
+        }
+
+        .letters .i,
+        .earth {
+            grid-area: 3 / 2;
+        }
+
+        .tile {
+            --coat: color-mix(in srgb, var(--tone) var(--mute), transparent);
+            background-image:
+                linear-gradient(var(--coat), var(--coat)), var(--photo);
+        }
+
+        .seaweed {
+            --photo: url("/img/seaweed-480.avif");
+            --tone: #0c2a6e;
+        }
+        .moth {
+            --photo: url("/img/moth-480.avif");
+            --tone: #ffe58a;
+        }
+        .astronaut {
+            --photo: url("/img/astronaut-480.avif");
+            --tone: #2b52cf;
+        }
+        .core-memory {
+            --photo: url("/img/core-memory-480.avif");
+            --tone: #f0604c;
+        }
+        .punch-card {
+            --photo: url("/img/punch-card-480.avif");
+            --tone: var(--blue);
+        }
+        .tracks {
+            --photo: url("/img/tracks-480.avif");
+            --tone: #d8cdb8;
+        }
+        .bootprint {
+            --photo: url("/img/bootprint-480.avif");
+            --tone: #5a5145;
+        }
+        .operator {
+            --photo: url("/img/operator-480.avif");
+            --tone: #e6dcc8;
+        }
+        .craters {
+            --photo: url("/img/craters-480.avif");
+            --tone: var(--yellow);
+        }
+        .saturn {
+            --photo: url("/img/saturn-480.avif");
+            --tone: #f0503a;
+        }
+        .chip {
+            --photo: url("/img/chip-480.avif");
+            --tone: var(--yellow);
+        }
+        .algae {
+            --photo: url("/img/algae-480.avif");
+            --tone: var(--blue);
+        }
+    }
+}
+
+@layer motion {
+    .earth {
+        animation: spin var(--spin) linear infinite;
+    }
+
+    @keyframes spin {
+        to {
+            rotate: 1turn;
+        }
+    }
+}
