@@ -1,0 +1,69 @@
+@font-face {
+    font-family: Jost;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/jost-regular.woff2");
+}
+
+@font-face {
+    font-family: Jost;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/fonts/jost.woff2");
+}
+
+@font-face {
+    font-family: Martian Mono;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/martian-mono.woff2");
+}
+
+@font-face {
+    font-family: Martian Mono;
+    font-weight: 800;
+    font-display: swap;
+    src: url("/fonts/martian-mono-bold.woff2");
+}
+
+@font-face {
+    font-family: Martian Mono;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/martian-mono-ext.woff2");
+    unicode-range: U+0100-02BA;
+}
+
+:root {
+    /* Colors */
+    --red: #e2331f;
+    --blue: #1e3fae;
+    --yellow: #f5b50a;
+    --black: #141210;
+    --paper: #f3ebda;
+
+    /* How much flat color covers the photos on phones: 0% is the plain photo */
+    --mute: 50%;
+
+    --background: var(--paper) url("/img/paper-512.avif");
+    --text: var(--black);
+
+    /* Type */
+    --font: Jost, Futura, sans-serif;
+    --font-weight: 700;
+    --font-size: clamp(1.25rem, 2vw, 1.9rem);
+
+    --font-mono: "Martian Mono", ui-monospace, monospace;
+    --font-mono-weight: 400;
+    --font-mono-bold: 800;
+    --font-mono-size: clamp(0.8rem, 1.1vw, 1.05rem);
+
+    /* Spacing */
+    --space-s: 0.6rem;
+    --space-m: clamp(1.25rem, 3vw, 2.75rem);
+    --space-l: clamp(1.25rem, 4vw, 3.75rem);
+    --footer-height: 6rem;
+
+    /* Motion */
+    --spin: 90s;
+}
