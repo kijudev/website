@@ -2,7 +2,7 @@
 default:
     @just --list
 
-# Generate responsive AVIF/WebP variants from images/ into img/
+# Generate responsive AVIF/WebP variants from images/ into public/img/
 optimize *args:
     python3 scripts/images.py optimize {{ args }}
 

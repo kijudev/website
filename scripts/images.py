@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate responsive, modern-format images and print markup for them.
 
-    images.py optimize [--src images] [--out img] [--force]
+    images.py optimize [--src images] [--out public/img] [--force]
     images.py snippet NAME [--alt TEXT] [--sizes 100vw]
 
 Every image in --src becomes AVIF and WebP variants at several widths in --out,
@@ -119,9 +119,10 @@ def snippet(args):
         sys.exit(f"Unknown image {args.name!r}. Run `just optimize` first?")
 
     entry = manifest[args.name]
+    url = "/" + out.relative_to(args.site).as_posix()
 
     def srcset(fmt):
-        return ", ".join(f"{out}/{args.name}-{w}.{fmt} {w}w" for w in entry["widths"])
+        return ", ".join(f"{url}/{args.name}-{w}.{fmt} {w}w" for w in entry["widths"])
 
     fallback = next((w for w in entry["widths"] if w >= 960), entry["widths"][-1])
     style = f"background-color:{entry['color']};background-image:url({entry['placeholder']})"
@@ -130,7 +131,7 @@ def snippet(args):
         f'<picture class="lazy-image" style="{style}">\n'
         f'    <source type="image/avif" srcset="{srcset("avif")}" sizes="{escape(args.sizes)}" />\n'
         f"    <img\n"
-        f'        src="{out}/{args.name}-{fallback}.webp"\n'
+        f'        src="{url}/{args.name}-{fallback}.webp"\n'
         f'        srcset="{srcset("webp")}"\n'
         f'        sizes="{escape(args.sizes)}"\n'
         f'        width="{entry["width"]}"\n'
@@ -148,7 +149,12 @@ def main():
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
 
-    parser.add_argument("--out", default="img", help="output folder (default: img)")
+    parser.add_argument(
+        "--out", default="public/img", help="output folder (default: public/img)"
+    )
+    parser.add_argument(
+        "--site", default="public", help="folder served as the site root (default: public)"
+    )
     commands = parser.add_subparsers(dest="command", required=True)
 
     optimize_parser = commands.add_parser("optimize", help="generate image variants")

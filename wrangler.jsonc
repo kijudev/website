@@ -2,7 +2,9 @@
   "name": "website",
   "compatibility_date": "2026-12-28",
   "assets": {
-    "directory": ".",
+    // Only this folder is uploaded; everything else in the repo stays local.
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
   },
 }
