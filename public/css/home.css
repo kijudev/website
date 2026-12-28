@@ -1,0 +1,116 @@
+@layer reset, theme, page, letters, motion;
+
+@import url("base.css") layer(reset);
+@import url("theme.css") layer(theme);
+
+@layer page {
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100svh;
+        background: var(--background);
+        color: var(--text);
+        font: var(--font-weight) var(--font-size) / 1 var(--font);
+    }
+
+    footer {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0 var(--space-m);
+        min-height: var(--footer-height);
+        padding: var(--space-s) var(--space-l);
+    }
+
+    footer p {
+        margin-right: auto;
+    }
+
+    a {
+        padding-block: var(--space-s);
+        color: inherit;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.3em;
+    }
+
+    @media (max-aspect-ratio: 3/4) {
+        footer p {
+            flex-basis: 100%;
+        }
+    }
+}
+
+/*
+ * Each tile is a photo with a flat shape on top of it. The shapes run past the
+ * tile's edges (-2 to 102), so no photo shows through between tiles.
+ */
+@layer letters {
+    .letters {
+        display: grid;
+        grid-template: repeat(2, minmax(0, 1fr)) / repeat(5, 1fr);
+        height: min(40vw, 100svh - var(--footer-height));
+    }
+
+    .letters svg {
+        width: 100%;
+        height: 100%;
+        background: var(--photo) var(--focus, center) / cover;
+        fill: var(--flat);
+        fill-rule: evenodd;
+    }
+
+    .seaweed { --photo: url("/img/seaweed-800.avif"); }
+    .moth { --photo: url("/img/moth-800.avif"); }
+    .astronaut { --photo: url("/img/astronaut-800.avif"); --focus: top; }
+    .core-memory { --photo: url("/img/core-memory-800.avif"); }
+    .punch-card { --photo: url("/img/punch-card-800.avif"); }
+    .tracks { --photo: url("/img/tracks-800.avif"); }
+    .bootprint { --photo: url("/img/bootprint-800.avif"); }
+    .operator { --photo: url("/img/operator-800.avif"); --focus: top; }
+    .craters { --photo: url("/img/craters-800.avif"); }
+    .saturn { --photo: url("/img/saturn-800.avif"); }
+
+    .red { --flat: var(--red); }
+    .blue { --flat: var(--blue); }
+    .yellow { --flat: var(--yellow); }
+    .black { --flat: var(--black); }
+    .paper { --flat: var(--paper); }
+
+    /* The Earth dots the i */
+    .letters .i,
+    .earth {
+        grid-area: 2 / 2;
+    }
+
+    .earth {
+        justify-self: center;
+        width: auto;
+        height: 48%;
+    }
+
+    /* Phones: the names run down in two columns */
+    @media (max-aspect-ratio: 3/4) {
+        .letters {
+            grid-template: repeat(5, minmax(0, 1fr)) / repeat(2, 1fr);
+            grid-auto-flow: column;
+            height: calc(100svh - var(--footer-height));
+        }
+    }
+}
+
+@layer motion {
+    .earth {
+        animation: spin var(--spin) linear infinite;
+    }
+
+    @keyframes spin {
+        to {
+            rotate: 1turn;
+        }
+    }
+}

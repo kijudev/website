@@ -1,0 +1,32 @@
+@font-face {
+    font-family: Jost;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/fonts/jost.woff2");
+}
+
+:root {
+    /* Colors */
+    --red: #e2331f;
+    --blue: #1e3fae;
+    --yellow: #f5b50a;
+    --black: #141210;
+    --paper: #f3ebda;
+
+    --background: var(--paper) url("/img/paper-512.avif");
+    --text: var(--black);
+
+    /* Type */
+    --font: Jost, Futura, sans-serif;
+    --font-weight: 700;
+    --font-size: clamp(1.1rem, 2vw, 1.9rem);
+
+    /* Spacing */
+    --space-s: 0.6rem;
+    --space-m: clamp(1.25rem, 3vw, 2.75rem);
+    --space-l: clamp(1.25rem, 4vw, 3.75rem);
+    --footer-height: 6rem;
+
+    /* Motion */
+    --spin: 90s;
+}
