@@ -1,5 +1,12 @@
 @font-face {
     font-family: Jost;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/jost-regular.woff2");
+}
+
+@font-face {
+    font-family: Jost;
     font-weight: 700;
     font-display: swap;
     src: url("/fonts/jost.woff2");
@@ -12,7 +19,13 @@
     src: url("/fonts/martian-mono.woff2");
 }
 
-/* Polish letters, only downloaded when a page uses them */
+@font-face {
+    font-family: Martian Mono;
+    font-weight: 800;
+    font-display: swap;
+    src: url("/fonts/martian-mono-bold.woff2");
+}
+
 @font-face {
     font-family: Martian Mono;
     font-weight: 400;
@@ -42,6 +55,7 @@
 
     --font-mono: "Martian Mono", ui-monospace, monospace;
     --font-mono-weight: 400;
+    --font-mono-bold: 800;
     --font-mono-size: clamp(0.8rem, 1.1vw, 1.05rem);
 
     /* Spacing */
