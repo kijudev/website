@@ -2,20 +2,28 @@
 
 @import url("base.css") layer(reset);
 @import url("theme.css") layer(theme);
+@import url("article.css") layer(page);
 @import url("letters.css");
 
 @layer page {
-    body {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        height: 100svh;
-        background: var(--background);
-        color: var(--text);
-        font: var(--font-weight) var(--font-size) / 1 var(--font);
+    html {
+        scroll-snap-type: y mandatory;
     }
 
-    main {
+    body {
+        background: var(--background);
+        color: var(--text);
+    }
+
+    .screen {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        min-height: 100svh;
+        scroll-snap-align: start;
+    }
+
+    .banner {
         position: relative;
     }
 
@@ -31,31 +39,47 @@
         height: calc(100% / var(--rows));
         padding-block: var(--space-s);
         color: white;
-        font: var(--font-mono-weight) var(--font-mono-small) / 1 var(--font-mono);
+        line-height: 1;
         writing-mode: vertical-rl;
         white-space: nowrap;
         rotate: 180deg;
     }
 
     .credit:hover {
-        color: var(--yellow);
+        color: var(--red);
     }
 
-    footer {
+    nav {
         display: flex;
-        align-items: center;
-        gap: var(--space-m);
-        min-height: var(--footer-height);
-        padding: var(--space-s) var(--space-l);
+        justify-content: flex-end;
+        gap: 0 var(--space-m);
+        margin-top: auto;
+        padding-inline: var(--space-l);
+        font: var(--font-weight) var(--font-size) / 1 var(--font);
     }
 
-    footer p {
-        margin-right: auto;
-        font: var(--font-mono-bold) var(--font-mono-size) / 1 var(--font-mono);
+    nav a {
+        padding-block: 1em;
     }
 
-    footer a {
-        padding-block: var(--space-s);
+    /* Quarter circle in the corner, never taller than the space under the letters */
+    .cta {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        display: grid;
+        align-content: end;
+        width: min(7em, 100svh - var(--letters-height));
+        aspect-ratio: 1;
+        padding-left: 1em;
+        border-radius: 0 100% 0 0;
+        background: var(--black);
+        color: var(--paper);
+        text-decoration: none;
+    }
+
+    .cta:hover {
+        color: var(--green);
     }
 
     @media (max-aspect-ratio: 6/5) {
@@ -69,23 +93,18 @@
             --rows: 4;
         }
 
-        footer {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 0;
-            padding: 0 0 env(safe-area-inset-bottom);
+        nav {
+            flex-direction: column;
+            align-items: flex-end;
+            padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
         }
 
-        footer p {
-            grid-column: 1 / -1;
+        nav a {
+            padding-block: 0.4rem;
         }
 
-        footer > * {
-            padding: var(--space-s);
-        }
-
-        footer a {
-            padding-block: 1rem;
+        .cta {
+            padding-bottom: 0.9rem;
         }
     }
 }

@@ -37,7 +37,7 @@
 
     .colors {
         display: grid;
-        grid-template-columns: repeat(5, 1fr);
+        grid-template-columns: repeat(6, 1fr);
     }
 
     .colors li {
@@ -116,11 +116,6 @@
     @media (max-width: 50rem) {
         .colors {
             grid-template-columns: repeat(2, 1fr);
-        }
-
-        .colors li:last-child {
-            grid-column: 1 / -1;
-            aspect-ratio: auto;
         }
 
         .type li {

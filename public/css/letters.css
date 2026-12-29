@@ -1,8 +1,12 @@
 @layer letters {
+    :root {
+        --letters-height: min(40vw, 100svh - var(--footer-height));
+    }
+
     .letters {
         display: grid;
         grid-template: repeat(2, minmax(0, 1fr)) / repeat(5, 1fr);
-        height: min(40vw, 100svh - var(--footer-height));
+        height: var(--letters-height);
     }
 
     .tile {
@@ -59,6 +63,9 @@
     .yellow {
         --flat: var(--yellow);
     }
+    .green {
+        --flat: var(--green);
+    }
     .black {
         --flat: var(--black);
     }
@@ -88,9 +95,12 @@
      *   J E K .
      */
     @media (max-aspect-ratio: 6/5) {
+        :root {
+            --letters-height: min(75vw, 100svh - var(--footer-height));
+        }
+
         .letters {
             grid-template: repeat(3, minmax(0, 1fr)) / repeat(4, 1fr);
-            height: min(75vw, 100svh - var(--footer-height));
         }
 
         .letters .i,
@@ -111,9 +121,12 @@
      *   E K .
      */
     @media (max-aspect-ratio: 3/4) {
+        :root {
+            --letters-height: min(400vw / 3, 100svh - var(--footer-height));
+        }
+
         .letters {
             grid-template: repeat(4, minmax(0, 1fr)) / repeat(3, 1fr);
-            height: min(400vw / 3, 100svh - var(--footer-height));
         }
 
         .letters .i,

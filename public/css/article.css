@@ -1,0 +1,53 @@
+/* Full-screen teaser for an upcoming article */
+.article {
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+    padding: var(--space-l);
+    background: var(--black);
+    color: var(--paper);
+    text-align: center;
+}
+
+.article h2 {
+    margin-bottom: var(--space-s);
+    font: var(--font-weight) clamp(2.5rem, 5vw, 5.5rem) / 1 var(--font);
+}
+
+.article p {
+    font: var(--text-weight) var(--font-size) / 1.25 var(--font);
+    text-wrap: balance;
+}
+
+.article time {
+    color: var(--green);
+}
+
+.article button {
+    position: absolute;
+    top: var(--space-s);
+    right: var(--space-l);
+    padding-block: var(--space-m);
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+/* Both languages are in the page; the lang of the article picks one */
+.article[lang="en"] [lang="pl"],
+.article[lang="pl"] [lang="en"] {
+    display: none;
+}
+
+/* Black and white photo: shaded into a sphere, then tinted green */
+.bomb {
+    width: min(78vw, 31rem, 45svh);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 60% 35%, transparent 45%, #000c 72%),
+        linear-gradient(var(--green) 0 0),
+        url("/img/bomb-960.avif") center / cover;
+    background-blend-mode: multiply;
+    filter: contrast(1.25) brightness(1.15);
+    mix-blend-mode: lighten;
+}

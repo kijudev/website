@@ -13,6 +13,22 @@
 }
 
 @font-face {
+    font-family: Jost;
+    font-weight: 400;
+    font-display: swap;
+    src: url("/fonts/jost-ext.woff2");
+    unicode-range: U+0100-02BA;
+}
+
+@font-face {
+    font-family: Jost;
+    font-weight: 700;
+    font-display: swap;
+    src: url("/fonts/jost-ext.woff2");
+    unicode-range: U+0100-02BA;
+}
+
+@font-face {
     font-family: Martian Mono;
     font-weight: 400;
     font-display: swap;
@@ -39,6 +55,7 @@
     --red: #e2331f;
     --blue: #1e3fae;
     --yellow: #f5b50a;
+    --green: #3ddc6b;
     --black: #141210;
     --paper: #f3ebda;
 
@@ -67,7 +84,7 @@
     --space-s: 0.6rem;
     --space-m: clamp(1.25rem, 3vw, 2.75rem);
     --space-l: clamp(1.25rem, 4vw, 3.75rem);
-    --footer-height: 6rem;
+    --footer-height: clamp(7rem, 10vw, 9rem);
 
     /* Motion */
     --spin: 90s;
@@ -81,4 +98,9 @@ a {
 
 a:hover {
     color: var(--red);
+}
+
+/* Small print: labels, captions, dates */
+.note {
+    font: var(--font-mono-weight) var(--font-mono-small) / 1.6 var(--font-mono);
 }

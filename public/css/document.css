@@ -31,7 +31,6 @@
         font-size: var(--heading-size);
     }
 
-    .note,
     footer {
         font: var(--font-mono-weight) var(--font-mono-small) / 1.6
             var(--font-mono);

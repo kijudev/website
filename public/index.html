@@ -7,118 +7,132 @@
             content="width=device-width, initial-scale=1.0, viewport-fit=cover"
         />
         <title>Jakub Kijek</title>
-        <meta
-            name="description"
-            content="Jakub Kijek. Website under construction."
-        />
+        <meta name="description" content="Jakub Kijek" />
         <meta name="theme-color" content="#f3ebda" />
         <link rel="stylesheet" href="/css/home.css" />
+        <script src="/js/article.js" defer></script>
     </head>
     <body>
-        <main>
-            <h1 class="letters" aria-label="Jakub Kijek">
-                <svg
-                    class="tile seaweed red"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M-2 -2H50V50H0A50 50 0 0 0 100 50V-2H102V102H-2Z"
+        <header class="screen">
+            <div class="banner">
+                <h1 class="letters" aria-label="Jakub Kijek">
+                    <svg
+                        class="tile seaweed red"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M-2 -2H50V50H0A50 50 0 0 0 100 50V-2H102V102H-2Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile moth black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M0 102V50A50 50 0 0 1 100 50V102H68V76H32V102Z M50 32A14 14 0 0 0 50 60A14 14 0 0 0 50 32Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile astronaut paper"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile core-memory black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M34 -2V50A16 16 0 0 0 66 50V-2Z M-2 -2H0V50A50 50 0 0 0 100 50V-2H102V102H-2Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile punch-card paper"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M75 -2V0A25 25 0 0 1 75 50A25 25 0 0 1 75 100V102H102V-2Z M66 13A12 12 0 0 0 66 37A12 12 0 0 0 66 13Z M66 63A12 12 0 0 0 66 87A12 12 0 0 0 66 63Z"
+                        />
+                    </svg>
+                    <svg class="tile chip spare"></svg>
+                    <svg
+                        class="tile tracks blue"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                        />
+                    </svg>
+                    <svg
+                        class="tile bootprint yellow i"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path d="M-2 -2H102V102H70V48H30V102H-2Z" />
+                    </svg>
+                    <svg
+                        class="tile operator red"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path d="M50 -2H102V50H100A50 50 0 0 1 0 50H50Z" />
+                    </svg>
+                    <svg
+                        class="tile craters black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path d="M102 22H40V39H82V61H40V78H102Z" />
+                    </svg>
+                    <svg
+                        class="tile saturn black"
+                        viewBox="0 0 100 100"
+                        preserveAspectRatio="none"
+                    >
+                        <path
+                            d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
+                        />
+                    </svg>
+                    <svg class="tile algae spare"></svg>
+                    <img
+                        class="earth"
+                        src="/img/earth-600.avif"
+                        alt=""
+                        width="600"
+                        height="600"
                     />
-                </svg>
-                <svg
-                    class="tile moth black"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M0 102V50A50 50 0 0 1 100 50V102H68V76H32V102Z M50 32A14 14 0 0 0 50 60A14 14 0 0 0 50 32Z"
-                    />
-                </svg>
-                <svg
-                    class="tile astronaut paper"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
-                    />
-                </svg>
-                <svg
-                    class="tile core-memory black"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M34 -2V50A16 16 0 0 0 66 50V-2Z M-2 -2H0V50A50 50 0 0 0 100 50V-2H102V102H-2Z"
-                    />
-                </svg>
-                <svg
-                    class="tile punch-card paper"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M75 -2V0A25 25 0 0 1 75 50A25 25 0 0 1 75 100V102H102V-2Z M66 13A12 12 0 0 0 66 37A12 12 0 0 0 66 13Z M66 63A12 12 0 0 0 66 87A12 12 0 0 0 66 63Z"
-                    />
-                </svg>
-                <svg class="tile chip spare"></svg>
-                <svg
-                    class="tile tracks blue"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
-                    />
-                </svg>
-                <svg
-                    class="tile bootprint yellow i"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path d="M-2 -2H102V102H70V48H30V102H-2Z" />
-                </svg>
-                <svg
-                    class="tile operator red"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path d="M50 -2H102V50H100A50 50 0 0 1 0 50H50Z" />
-                </svg>
-                <svg
-                    class="tile craters black"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path d="M102 22H40V39H82V61H40V78H102Z" />
-                </svg>
-                <svg
-                    class="tile saturn black"
-                    viewBox="0 0 100 100"
-                    preserveAspectRatio="none"
-                >
-                    <path
-                        d="M42 -2H70L42 38Z M42 102H70L42 62Z M102 16.5L75 50L102 83.5Z"
-                    />
-                </svg>
-                <svg class="tile algae spare"></svg>
-                <img
-                    class="earth"
-                    src="/img/earth-600.avif"
-                    alt=""
-                    width="600"
-                    height="600"
-                />
-            </h1>
-            <a class="credit" href="/sources">Photo sources</a>
-        </main>
+                </h1>
+                <a class="credit note" href="/sources">Photo sources</a>
+            </div>
 
-        <footer>
-            <p>Under construction</p>
-            <a href="https://github.com/kijudev" target="_blank">GitHub</a>
-            <a href="#linkedin">LinkedIn</a>
-            <a href="#discord">Discord</a>
-        </footer>
+            <nav>
+                <a class="cta" href="#article">New<br />article</a>
+                <a href="https://github.com/kijudev" target="_blank">GitHub</a>
+                <a href="#linkedin" target="_blank">LinkedIn</a>
+                <a href="#discord" target="_blank">Discord</a>
+            </nav>
+        </header>
+
+        <main class="screen article" id="article" lang="en">
+            <button class="note" type="button">Polski</button>
+            <div class="bomb"></div>
+            <div lang="en">
+                <h2>A Conversation with Bomb No. 20</h2>
+                <p>Lem, Spheromachy and Orders No One Gave</p>
+            </div>
+            <div lang="pl">
+                <h2>Rozmowa z bombą nr 20</h2>
+                <p>Lem, sferomachia i rozkazy, których nikt nie wydał</p>
+            </div>
+            <time class="note" datetime="2027-01-18">2027.01.18</time>
+        </main>
     </body>
 </html>

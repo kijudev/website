@@ -19,6 +19,16 @@
     "color": "#4d69c5",
     "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAgCdASoQABAAA4BaJbACdAD0E8CkBlUAAP7ln6hpT3PCJL0ByAbwY+XVYds/mb9zvH9Tzu64ubH2QAA="
   },
+  "bomb": {
+    "width": 960,
+    "height": 960,
+    "widths": [
+      480,
+      960
+    ],
+    "color": "#5a5a5a",
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQABAAA4BaJaQAAh3AHcYAAP7jTN3q0Kj9Ol0bGSyjzVGUqw6NyLZwAAA="
+  },
   "bootprint": {
     "width": 800,
     "height": 800,

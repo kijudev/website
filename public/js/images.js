@@ -15,6 +15,7 @@ new MutationObserver((mutations) => {
     for (const node of addedNodes) {
       if (node.nodeType !== Node.ELEMENT_NODE) continue;
       if (node.matches(".lazy-image img")) watch(node);
+
       node.querySelectorAll(".lazy-image img").forEach(watch);
     }
   }
