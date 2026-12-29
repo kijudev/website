@@ -23,6 +23,11 @@
         scroll-snap-align: start;
     }
 
+    /* Still fills the screen when a phone hides its address bar */
+    .article {
+        min-height: 100lvh;
+    }
+
     .banner {
         position: relative;
     }
